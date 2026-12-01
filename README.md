@@ -4,7 +4,7 @@
 
 [English](#english) | [中文说明](#中文说明)
 
-<img width="1617" height="758" alt="TD_Rtmlib Preview" src="https://github.com/user-attachments/assets/278ab320-70f8-4e82-8015-deb816e19d1f" />
+![TD_Rtmlib v1.1 Preview](ScreenShot.png)
 
 ---
 
@@ -41,6 +41,7 @@ Extract the ZIP archive and place the `models/` folder next to `rtmlib v1.1.toe`
 TD_Rtmlib/
 ├── rtmlib v1.1.toe
 ├── install_rtmlib.bat
+├── TDMovieOut.0.mov
 └── models/
     ├── rtmdet/
     └── rtmpose/
@@ -101,6 +102,7 @@ Open **`rtmlib v1.1.toe`** in TouchDesigner 2025+.
 TD_Rtmlib/
 ├── rtmlib v1.1.toe
 ├── install_rtmlib.bat
+├── TDMovieOut.0.mov
 └── models/
     ├── rtmdet/
     └── rtmpose/
